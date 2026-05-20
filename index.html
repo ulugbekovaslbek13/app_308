@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counter</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background: #e5e7eb;
+      }
+      .counter-card {
+        background: white;
+        padding: 40px;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+      }
+      #number {
+        font-size: 4rem;
+        font-weight: bold;
+        margin: 20px 0;
+        color: #1f2937;
+      }
+      button {
+        padding: 10px 20px;
+        font-size: 18px;
+        margin: 5px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        color: white;
+      }
+      .inc {
+        background: #10b981;
+      }
+      .dec {
+        background: #f59e0b;
+      }
+      .res {
+        background: #ef4444;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="counter-card">
+      <h2>Hisoblagich</h2>
+      <div id="number">0</div>
+      <button class="dec" onclick="change(-1)">- Kamaytirish</button>
+      <button class="res" onclick="resetNum()">Nollash</button>
+      <button class="inc" onclick="change(1)">+ Oshirish</button>
+    </div>
+
+    <script>
+      let count = 0;
+      const numDisplay = document.getElementById("number");
+      function change(val) {
+        count += val;
+        numDisplay.textContent = count;
+      }
+      function resetNum() {
+        count = 0;
+        numDisplay.textContent = count;
+      }
+    </script>
+  </body>
+</html>
